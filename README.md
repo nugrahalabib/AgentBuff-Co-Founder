@@ -323,3 +323,10 @@ MIT. Copyright (c) 2026 Nugraha Labib Mujaddid and AgentBuff. Financial results 
 ---
 
 <sub>Made by [Nugraha Labib Mujaddid](https://github.com/nugrahalabib) · [nugrahalabib.com](https://nugrahalabib.com) · [nugrahalabib@gmail.com](mailto:nugrahalabib@gmail.com)</sub>
+
+## Related
+
+- [Presentation Skills](https://github.com/nugrahalabib/AgentBuff-Presentation-Skills)
+- [FinFreedom](https://github.com/nugrahalabib/FinFreedom)
+- [AgentBuff](https://github.com/nugrahalabib/agentbuff-showcase)
+- [All my work on GitHub](https://github.com/nugrahalabib)
